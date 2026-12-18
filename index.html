@@ -211,7 +211,6 @@ const mins=S.r*20,total=S.p*S.r*PER,L=['🎯 *ISLA TÁCTICA — ORDEN DE RESERVA
 if(team.value.trim())L.push('🛡️ Escuadrón: '+team.value.trim());
 L.push('📞 Teléfono: '+tel.value.trim(),'🎮 Modalidad: '+modName(),'📅 Fecha: '+fdate(fecha.value),'🕓 Hora: '+S.t,'🔁 Rondas: '+S.r+' × 20 min ('+mins+' min de juego)','👥 Escuadra: '+S.p+' jugadores','📦 Paquete: Asalto Total — $800 CUP c/u por ronda','🧰 Munición: '+(S.r*2)+' cargadores + equipamiento completo por jugador','💰 *TOTAL A PAGAR: '+fmt(total)+' CUP* (Pago en base)');
 if(notas.value.trim())L.push('📝 Notas: '+notas.value.trim());
-L.push('📍 Base: Detrás de El Torreón, Santa Cruz del Norte, Mayabeque','⏱️ Briefing: llegada 15 min antes del turno.');
 const text=L.join('\n'),url='https://wa.me/'+WA+'?text='+encodeURIComponent(text),ok=copyText(text);
 if(!ok&&navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(text).catch(()=>{});
 const w=window.open(url,'_blank','noopener');if(!w)location.href=url;
